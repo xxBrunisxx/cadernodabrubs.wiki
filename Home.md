@@ -19,3 +19,19 @@ python
 Para sair do prompt do python digitar:
 
 exit()
+
+Identação no python(TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação(TAB)
+
+Para entrar no prompt de comando do windows devo digitar cmd na barra de pesquisa do windows:
+
+cmd
+
+Para entrar no prompt do python digite python:
+
+python
+
+Para sair do prompt do python digite:
+
+exit()
+
+Para mostrar um bloco de codigo o python utliza a identaçao em outas linguagens eles utilizam {} ja no python utilizasse o TAB ex: if 5>2: print("cinco é maior que cinco")
