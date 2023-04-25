@@ -36,8 +36,13 @@ exit()
 
 Para mostrar um bloco de codigo o python utliza a identaçao em outas linguagens eles utilizam {} ja no python utilizasse o TAB ex: if 5>2: print("cinco é maior que cinco")
 
-MULTIPLICAÇAO
-https://github.com/xxBrunisxx/cadernodabrubs/blob/main/madona/multiplicacao.py
+EXERCICIOS
 
-IDADE
-https://github.com/xxBrunisxx/cadernodabrubs/blob/main/madona/idade.py
+2.1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números 
+Resposta:https://github.com/xxBrunisxx/cadernodabrubs/blob/main/madona/multiplicacao.py
+
+2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
+Resposta:
+
+
+
