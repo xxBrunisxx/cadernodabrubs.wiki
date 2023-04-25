@@ -38,3 +38,6 @@ Para mostrar um bloco de codigo o python utliza a identaçao em outas linguagens
 
 MULTIPLICAÇAO
 https://github.com/xxBrunisxx/cadernodabrubs/blob/main/madona/multiplicacao.py
+
+IDADE
+https://github.com/xxBrunisxx/cadernodabrubs/blob/main/madona/idade.py
