@@ -44,5 +44,36 @@ Resposta:https://github.com/xxBrunisxx/cadernodabrubs/blob/main/madona/multiplic
 2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 Resposta:https://github.com/xxBrunisxx/cadernodabrubs/blob/main/madona/multiplicacao.py
 
+3 - Game RENPY
+Questões:
 
+3.1 - O que é RENPY?
 
+R:Resumindo, Ren'Py é um engine (motor de ferramentas para a criação de jogos) para a criação de Visual Novels baseado em Python. Ele permite que você use imagens, músicas e palavras para contar sua história. Contando com um dos melhores e mais personalizáveis sistemas de criação existentes, ele é a ferramenta perfeita para dar asas à sua imaginação.
+
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+R:É necessário baixar o site do RENPY (https://www.renpy.org/latest.html), escolher a versão na qual você quer, extrair em uma pasta do seu computador, de preferência no seu disco principal. Porém podem instalar ele em qualquer disco no seu computador.
+Logo apos, abra o seu app. 
+
+**Já no renpy:**
+ 
+Projects: Aqui se encontra os projetos existentes. Para criar um novo, clique em "Create New Project".
+Launch Project - Executar o projeto (jogar)
+Edit File- Aqui se encontra os arquivos da sua VN: Script.rpy, Options.rpy e Screens.rpy. Clicando em qualquer um deles, uma interface de edição de texto irá se abrir.
+Open Directory - Contém as pastas do seu jogo. Em "game" é onde você colocará todas as imagens e sons.
+Check Script (Lint) - Checar o código-fonte do jogo em busca de erros, validar.
+Change Theme - Altera a interface da Visual Novel.
+Delete Persistent - Tarefa de manutenção - remoção de arquivos persistentes do projeto.
+Build Distributions - Cria um arquivo compactado com tudo o que se encontra dentro da pasta de projeto.
+Preferences - Abre a tela de opções do Ren'Py, aqui você pode mudar o idioma, a pasta onde se encontra o projeto e o mais importante, decidir o editor de textos.
+Além disso baixamos o vs.code para executar as name tags.
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:utilizamos a name tag "define e = Character("Eileen")"
+
+3.4 - Como exibir a fala do personagem?
+
+R:LABEL START utilizamos este name tag para adicionar falas, e com as abreviações (como "e","b" etc) ditamos quem ira falar.
+  
