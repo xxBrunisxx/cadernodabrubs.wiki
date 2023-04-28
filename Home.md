@@ -75,5 +75,47 @@ R:utilizamos a name tag "define e = Character("Eileen")"
 
 3.4 - Como exibir a fala do personagem?
 
-R:LABEL START utilizamos este name tag para adicionar falas, e com as abreviações (como "e","b" etc) ditamos quem ira falar.
+R: É preciso anunciar qual personagem vai falar usando a letra definida
+
+ label start:
+
+     f "olá eu sou o Fulano. Qual seu nome?"
+
+     c "Meu nome é Ciclano, prazer em conhece-lo Fulano"
+
+     "Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"
+
+4 - Menu interativo RENPY
+
+4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+
+R:Para se criar um menu é necessário copiar um codigo que fica disponivel dentro do proprio site do REN'PY.
+Logo em seguida inserimos o codigo dentro do vs.code logo abaixo da ultima fala dos personagens com "#aqui começa o menu" no inicio
+(Esse exemplo de codigo é utilizado e modificado de acordo com sua historia)
+
+s "Sure, but what's a \"visual novel?\""
+
+menu:
+
+    "It's a videogame.":
+        jump game
+
+    "It's an interactive book.":
+        jump book
+
+label game:
+
+    m "It's a kind of videogame you can play on your computer or a console."
+
+    jump marry
+
+label book:
+
+    m "It's like an interactive book that you can read on a computer or a console."
+
+    jump marry
+
+label marry:
+
+    "And so, we become a visual novel creating duo."
   
