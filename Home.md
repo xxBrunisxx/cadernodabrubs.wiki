@@ -118,4 +118,7 @@ label book:
 label marry:
 
     "And so, we become a visual novel creating duo."
+
+JOGO REN'PY
+LINK:http://127.0.0.1:8042/index.html
   
