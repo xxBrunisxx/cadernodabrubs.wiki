@@ -120,7 +120,8 @@ label marry:
     "And so, we become a visual novel creating duo."
 
 JOGO REN'PY
-LINK:http://127.0.0.1:8042/index.html
+LINK:https://xxbrunisxx.github.io/gamexuxapy/
 
-FLUXOGRAMA:https://drive.google.com/file/d/1LwE2Rl7C9FoV58QL7Bb2YlMy7_Na7zWI/view?usp=sharing
+FLUXOGRAMA
+LINK:https://drive.google.com/file/d/1LwE2Rl7C9FoV58QL7Bb2YlMy7_Na7zWI/view?usp=sharing
   
