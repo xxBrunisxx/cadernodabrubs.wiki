@@ -121,4 +121,6 @@ label marry:
 
 JOGO REN'PY
 LINK:http://127.0.0.1:8042/index.html
+
+FLUXOGRAMA:https://drive.google.com/file/d/1LwE2Rl7C9FoV58QL7Bb2YlMy7_Na7zWI/view?usp=sharing
   
