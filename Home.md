@@ -135,4 +135,15 @@ LINK:https://drive.google.com/file/d/1LwE2Rl7C9FoV58QL7Bb2YlMy7_Na7zWI/view?usp=
 C = 5 * ((F-32) / 9). f=input ("Qual a temperatura em °F?") x=float(f) print(x) c= 5 * ((f-32) / 9) print (c)
 
 5.3 - Faça um programa que peça para o usuário digite uma letra e verifique se a letra é vogal ou consoante
+
+letrinha= input ("digite uma letra:\n")
+print ("voce digitou", letrinha)
+if letrinha== "a":
+        print("voce digitou uma vogal")
+elif letrinha== "e" :
+        print("voce digitou uma vogal")
+elif letrinha== "i" :
+        print("voce digitou uma vogal")
+else:
+        print ("voce digitou uma consoante")
   
